@@ -8,101 +8,87 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="site-header" id="top">
-        <a class="brand" href="#top" aria-label="Stillspace home">STILLSPACE<span>.</span></a>
-
-        <nav class="main-nav" aria-label="Main navigation">
-            <a href="#story">Our idea</a>
-            <a href="#moments">Small moments</a>
-            <a href="#pause">Take a pause</a>
-        </nav>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#top">STILLSPACE<span>.</span></a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="#moments">Small moments</a>
+                <a href="#quote">A reminder</a>
+                <a href="#pause">Take a pause</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section class="hero">
-            <div class="hero-copy">
-                <p class="eyebrow">A QUIETER KIND OF EVERYDAY</p>
-                <h1>Make room for the moments that matter.</h1>
-                <p class="hero-text">
-                    Life moves quickly. Take a breath, look around, and give
-                    yourself a little space to enjoy where you are.
-                </p>
-                <a class="primary-link" href="#moments">Find your moment <span aria-hidden="true">↗</span></a>
-            </div>
-
-            <div class="hero-photo">
-                <img
-                    src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=85"
-                    alt="A calm mountain lake surrounded by trees"
-                >
-                <p class="photo-note">01 / BREATHE IN, SLOWLY</p>
-            </div>
-        </section>
-
-        <section class="intro-section" id="story">
-            <p class="eyebrow">A SIMPLE REMINDER</p>
-            <h2>You don't have to rush<br>through every day.</h2>
-            <p class="intro-text">
-                STILLSPACE is a small reminder to slow down. Enjoy a warm
-                drink, step outside, or spend a few minutes doing nothing.
-                Sometimes a little pause is enough to reset your day.
-            </p>
-        </section>
-
-        <section class="moments-section" id="moments">
-            <div class="section-top">
-                <div>
-                    <p class="eyebrow">THE LITTLE THINGS</p>
-                    <h2>Choose a slower moment.</h2>
+    <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow">A QUIETER KIND OF EVERYDAY</p>
+                    <h1 id="hero-title">Make room for the moments that matter.</h1>
+                    <p class="hero-text">Life moves quickly. Take a breath, look around, and give yourself a little space to enjoy where you are.</p>
+                    <a class="button button-blue" href="#moments">Find your moment</a>
                 </div>
-                <p class="section-note">Simple moments can make an ordinary day feel special.</p>
-            </div>
-
-            <div class="moment-list">
-                <article class="moment-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=85"
-                        alt="A cup of coffee on a quiet table"
-                    >
-                    <p class="card-label">01 — SLOW MORNINGS</p>
-                    <h3>Start without hurry.</h3>
-                    <p>Enjoy your coffee or tea before the day gets busy.</p>
-                </article>
-
-                <article class="moment-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=85"
-                        alt="A peaceful walking path through a green forest"
-                    >
-                    <p class="card-label">02 — FRESH AIR</p>
-                    <h3>Step outside.</h3>
-                    <p>Take a short walk and notice the world around you.</p>
-                </article>
-
-                <article class="moment-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=85"
-                        alt="A mountain beneath a sky full of stars"
-                    >
-                    <p class="card-label">03 — QUIET NIGHTS</p>
-                    <h3>End the day gently.</h3>
-                    <p>Put the busy day aside and give yourself time to rest.</p>
-                </article>
+                <img class="hero-image"
+                    src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=85"
+                    alt="A quiet mountain lake surrounded by forest and hills"
+                    width="1400" height="900">
             </div>
         </section>
 
-        <section class="pause-section" id="pause">
-            <p class="eyebrow">A NOTE TO YOURSELF</p>
-            <h2>There is no need to have it all figured out today.</h2>
-            <p>Take things one moment at a time. You can begin again tomorrow.</p>
-            <a class="secondary-link" href="#top">Back to the top ↑</a>
+        <section class="moments-section" id="moments" aria-labelledby="moments-title">
+            <div class="content-width">
+                <h2 id="moments-title">Choose a slower moment.</h2>
+                <p class="section-intro">Small things can make an ordinary day feel special.</p>
+                <div class="moment-list">
+                    <article class="moment-card">
+                        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=700&q=85"
+                            alt="A freshly prepared cup of coffee on a table" width="700" height="500">
+                        <h3>Slow mornings</h3>
+                        <p>Enjoy your coffee or tea before the day gets busy.</p>
+                    </article>
+                    <article class="moment-card">
+                        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=85"
+                            alt="A green forest path in soft daylight" width="700" height="500">
+                        <h3>Fresh air</h3>
+                        <p>Take a short walk and notice the world around you.</p>
+                    </article>
+                    <article class="moment-card">
+                        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=85"
+                            alt="A mountain beneath a clear night sky" width="700" height="500">
+                        <h3>Quiet nights</h3>
+                        <p>Put the busy day aside and give yourself time to rest.</p>
+                    </article>
+                    <article class="moment-card">
+                        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=700&q=85"
+                            alt="A peaceful reading corner with a book and warm light" width="700" height="500">
+                        <h3>Little pauses</h3>
+                        <p>Read a few pages or sit quietly without rushing.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="quote-section" id="quote" aria-label="A simple reminder">
+            <blockquote>
+                “You don't have to have everything figured out today. Take things one moment at a time.”
+                <cite>— A STILLSPACE reminder</cite>
+            </blockquote>
+        </section>
+
+        <section class="cta-section" id="pause" aria-labelledby="cta-title">
+            <div class="cta-inner">
+                <div>
+                    <h2 id="cta-title">Make a little room for yourself.</h2>
+                    <p>Pause, breathe, and begin again at your own pace.</p>
+                </div>
+                <a class="button button-outline" href="#top">Back to top</a>
+            </div>
         </section>
     </main>
 
     <footer class="site-footer">
-        <a class="brand footer-brand" href="#top">STILLSPACE<span>.</span></a>
-        <p>Created as an exercise in HTML and CSS.</p>
-        <p class="copyright">© 2026 STILLSPACE</p>
+        <p>© 2026 STILLSPACE</p>
+        <p>Created as an HTML and CSS learning project.</p>
     </footer>
 </body>
 </html>
